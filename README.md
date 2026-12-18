@@ -31,7 +31,7 @@ This notebook explores:
 
 ### 2. Critical Reflection on AI
 
-[View Critical Reflection Notebook](/workspaces/ai-for-the-arts/critical-reflection.ipynb)
+[View Critical Reflection Notebook](critical-reflection.ipynb)
 
 This notebook includes:
 - Reviewing the machine learning workflow.
