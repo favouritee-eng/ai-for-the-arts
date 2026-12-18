@@ -40,7 +40,7 @@ This notebook includes:
 
 ### 3. Programming Concepts
 
-[View Programming Concepts Notebook](/workspaces/ai-for-the-arts/programming-notebook-exercises.ipynb)
+[View Programming Concepts Notebook](programming-notebook-exercises.ipynb)
 
 This notebook explores:
 - Variables, lists and loops.
