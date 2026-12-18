@@ -21,7 +21,7 @@ and the creative and ethical implications of AI.
 
 ### 1. Machine Learning
 
-[View Machine Learning Notebook](/workspaces/ai-for-the-arts/machine-learning.ipynb)
+[View Machine Learning Notebook](machine-learning.ipynb)
 
 This notebook explores:
 - Working with housing and image datasets.
